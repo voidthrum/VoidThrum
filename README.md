@@ -16,7 +16,7 @@ A single lesson or one review is fine as a start. To ask about a job, use the em
 
 ## Personal projects
 
-- [PhoLink](https://github.com/VoidThrum/pholink) lets you control your own Linux or Windows machine from a browser on the same LAN or VPN. There is no central server and no account; a device has to be approved by the host or use a WebAuthn passkey, and updates are signed. It is an unofficial fork of [Lunaris](https://github.com/collyn/lunaris), written in Rust. [Project page](https://voidthrum.github.io/pholink/).
+- [RemoteLine](https://github.com/VoidThrum/remoteline) lets you control your own Linux or Windows machine from a browser on the same LAN or VPN. There is no central server and no account; a device has to be approved by the host or use a WebAuthn passkey, and updates are signed. It is an unofficial fork of [Lunaris](https://github.com/collyn/lunaris), written in Rust. [Project page](https://voidthrum.github.io/remoteline/).
 - [Tinh Mệnh Đồ](https://tinhmenhdo.com/) is a Vietnamese astrology and lunar calendar site (Tử Vi, Tứ Trụ, Kinh Dịch, Kỳ Môn). The source is private.
 - [ubuntu-pure-gnome](https://github.com/VoidThrum/ubuntu-pure-gnome) is a Debian metapackage and APT repository that strips Snap, Ubuntu Dock and Yaru from Ubuntu, leaving stock GNOME, and sets up Flatpak, Zsh and the SKey Vietnamese input method.
 - [anvildroid](https://github.com/VoidThrum/anvildroid) is my fork of a Rust GUI for running Android apps in Waydroid. I added a high-contrast HUD skin and fixed a few UI bugs.
